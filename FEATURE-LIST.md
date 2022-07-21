@@ -4,15 +4,15 @@
 * logged in users can edit image description(text)
 * logged in users can delete their own image posts
 
-# 2. Likes
-* logged in users can like/unlike image posts
-* logged in users can see who liked and number of likes on image posts
-
-# 3. Comments
+# 2. Comments
 * logged in users can see comments on image posts
 * logged in users can post comments on image posts
 * logged in users can edit their own comments on image posts
 * logged in users can delete their own comments on image posts
+
+# 3. Likes
+* logged in users can like/unlike image posts
+* logged in users can see who liked and number of likes on image posts
 
 # 4. Following/Photo feed
 * logged in users can see some type of a photo feed on their main page
