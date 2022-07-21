@@ -20,7 +20,7 @@
 |----------------|-----------|-----------------------| 
 | id             | integer   | not null, primary key | 
 | caption        | varchar   | not null              | 
-| likeId         | integer   | not null              |
+| likeId         | integer   | not null, foreign key |
 | imageURL       | varchar   | not null              |
 | userId         | integer   | not null, foreign key | 
 | createdAt      | timestamp | not null              |
@@ -31,8 +31,8 @@
 | column name    | data type | details               | 
 |----------------|-----------|-----------------------| 
 | id             | integer   | not null, primary key | 
-| followerId     | integer   | not null              |
-| followingId    | integer   | not null              |
+| followerId     | integer   | not null, foreign key |
+| followingId    | integer   | not null, foreign key |
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
 
@@ -41,8 +41,8 @@
 | column name    | data type | details               | 
 |----------------|-----------|-----------------------| 
 | id             | integer   | not null, primary key | 
-| postId         | integer   | not null              | 
-| userId         | integer   | not null              |
+| postId         | integer   | not null, foreign key | 
+| userId         | integer   | not null, foreign key |
 | totalLikes     | integer   | not null              |
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              | 
