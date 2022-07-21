@@ -1,5 +1,5 @@
 
-![instagram](https://user-images.githubusercontent.com/99513086/180252103-203be9ca-dae8-40cf-a178-b7e48aedaa5d.png)
+![instagram](https://user-images.githubusercontent.com/99513086/180276514-557691c9-bfc0-47c0-a60f-24bed6af808f.png)
 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
@@ -10,7 +10,6 @@
 | id             | integer   | not null, primary key | 
 | username       | varchar   | not null, unique      | 
 | email          | varchar   | not null, unique      | 
-| postCount      | integer   | not null              | 
 | followers      | integer   | not null              | 
 | following      | integer   | not null              | 
 | bio            | varchar   | not null              | 
@@ -24,11 +23,31 @@
 | column name    | data type | details               | 
 |----------------|-----------|-----------------------| 
 | id             | integer   | not null, primary key | 
-| image          | varchar   | not null              | 
 | caption        | varchar   | not null              | 
-| likes          | integer   | not null              |
-| commentCount   | integer   | not null              |
+| likeId         | integer   | not null              |
+| imageId        | integer   | not null              |
 | userId         | integer   | not null, foreign key | 
+| createdAt      | timestamp | not null              |
+| updatedAt      | timestamp | not null              |
+
+
+## Likes
+| column name    | data type | details               | 
+|----------------|-----------|-----------------------| 
+| id             | integer   | not null, primary key | 
+| postId         | integer   | not null              | 
+| userId         | integer   | not null              |
+| totalLikes     | integer   | not null              |
+| createdAt      | timestamp | not null              |
+| updatedAt      | timestamp | not null              |
+
+
+## Images
+| column name    | data type | details               | 
+|----------------|-----------|-----------------------| 
+| id             | integer   | not null, primary key | 
+| image          | varchar   | not null              | 
+| userId         | integer   | not null              |
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
 
