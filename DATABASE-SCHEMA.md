@@ -1,6 +1,5 @@
 
-![instagram](https://user-images.githubusercontent.com/99513086/180276514-557691c9-bfc0-47c0-a60f-24bed6af808f.png)
-
+![instagram](https://user-images.githubusercontent.com/99513086/180280426-2562955d-c0aa-438e-babb-0905ea8900da.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -18,7 +17,6 @@
 | updatedAt      | timestamp | not null              | 
 
 
-
 ## Posts
 | column name    | data type | details               | 
 |----------------|-----------|-----------------------| 
@@ -27,6 +25,24 @@
 | likeId         | integer   | not null              |
 | imageId        | integer   | not null              |
 | userId         | integer   | not null, foreign key | 
+| createdAt      | timestamp | not null              |
+| updatedAt      | timestamp | not null              |
+
+
+## Followers
+| column name    | data type | details               | 
+|----------------|-----------|-----------------------| 
+| id             | integer   | not null, primary key | 
+| totalFollowers | integer   | not null              |
+| createdAt      | timestamp | not null              |
+| updatedAt      | timestamp | not null              |
+
+
+## Followings
+| column name    | data type | details               | 
+|----------------|-----------|-----------------------| 
+| id             | integer   | not null, primary key | 
+| totalFollowing | integer   | not null              |
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
 
@@ -50,7 +66,6 @@
 | userId         | integer   | not null              |
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
-
 
 
 ## Comments
