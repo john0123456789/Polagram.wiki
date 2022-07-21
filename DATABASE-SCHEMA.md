@@ -1,5 +1,5 @@
 
-![instagram](https://user-images.githubusercontent.com/99513086/180281136-305c13e2-38e4-4109-a884-879f897be5de.png)
+![instagram](https://user-images.githubusercontent.com/99513086/180301609-dcf5d7a0-3b33-4570-b429-44decf7c77a6.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -8,9 +8,7 @@
 |----------------|-----------|-----------------------| 
 | id             | integer   | not null, primary key | 
 | username       | varchar   | not null, unique      | 
-| email          | varchar   | not null, unique      | 
-| followers      | integer   | not null              | 
-| following      | integer   | not null              | 
+| email          | varchar   | not null, unique      |  
 | bio            | varchar   | not null              | 
 | hashedPassword | varchar   | not null              | 
 | createdAt      | timestamp | not null              | 
@@ -23,7 +21,7 @@
 | id             | integer   | not null, primary key | 
 | caption        | varchar   | not null              | 
 | likeId         | integer   | not null              |
-| imageId        | integer   | not null              |
+| imageURL       | varchar   | not null              |
 | userId         | integer   | not null, foreign key | 
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
@@ -33,16 +31,8 @@
 | column name    | data type | details               | 
 |----------------|-----------|-----------------------| 
 | id             | integer   | not null, primary key | 
-| totalFollowers | integer   | not null              |
-| createdAt      | timestamp | not null              |
-| updatedAt      | timestamp | not null              |
-
-
-## Followings
-| column name    | data type | details               | 
-|----------------|-----------|-----------------------| 
-| id             | integer   | not null, primary key | 
-| totalFollowing | integer   | not null              |
+| followerId     | integer   | not null              |
+| followingId    | integer   | not null              |
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
 
@@ -55,17 +45,7 @@
 | userId         | integer   | not null              |
 | totalLikes     | integer   | not null              |
 | createdAt      | timestamp | not null              |
-| updatedAt      | timestamp | not null              |
-
-
-## Images
-| column name    | data type | details               | 
-|----------------|-----------|-----------------------| 
-| id             | integer   | not null, primary key | 
-| image          | varchar   | not null              | 
-| userId         | integer   | not null              |
-| createdAt      | timestamp | not null              |
-| updatedAt      | timestamp | not null              |
+| updatedAt      | timestamp | not null              | 
 
 
 ## Comments
