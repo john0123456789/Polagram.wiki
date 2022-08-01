@@ -57,7 +57,5 @@
 > **DELETE: As a logged in user I should be able to completely delete my comment on an image post quickly and easily.**
 * There should be some type of `Delete` comment button attached to comments that I made and a confirmation of whether or not I truly want to delete said comment.
 
-# 8. Following/Photo feed
-> **READ: As a logged in user I should be able to see who is following me as well as some type of photo feed from people that I follow.**
-* There should be some type of `Followers` button in the navbar that takes me to a page that shows all my current followers.
+# 8. Photo feed
 * There should also be some type of `Home` button in the navbar that takes me to my home page where I can view all the recent/trending posts from people that I chose to follow.
