@@ -14,10 +14,9 @@
 * logged in users can like/unlike image posts
 * logged in users can see who liked and number of likes on image posts
 
-# 4. Following/Photo feed
+# 4. Photo feed
 * logged in users can see some type of a photo feed on their main page
-* logged in users can follow other users
-* logged in users can see who is following them
+
 
 # 5. Hosting on Heroku
 
